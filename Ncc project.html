@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+
+    <style>
+        body {
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+        }
+
+        .box {
+            width: 400px;
+            margin: 130px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px gray;
+            text-align: center;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* hide home page by default */
+        #homePage {
+            display: none;
+        }
+
+        /* show home page when targeted */
+        #homePage:target {
+            display: block;
+        }
+
+        /* hide login when home page is targeted */
+        #homePage:target ~ #loginPage {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Home Page -->
+<div class="box" id="homePage">
+    <h2>Welcome 🎉</h2>
+    <p>Login successful</p>
+    <a href="#loginPage">
+        <button>Logout</button>
+    </a>
+</div>
+
+<!-- Login Page -->
+<div class="box" id="loginPage">
+    <h2>Login</h2>
+<div id="loginPage">
+      <h1>Student Attendance</h1>
+      <input type="text" id="username" placeholder="Username" />
+      <input type="password" id="password" placeholder="Password" />
+      <p id="msg" class="center"></p>
+    </div>
+
+  
+    <a href="file:///C:/Users/Server/Documents/Ncc.html">
+        <button>Login</button>
+    </a>
+</div>
+
+</body>
+</html>
